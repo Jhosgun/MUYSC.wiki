@@ -1,5 +1,3 @@
-# Muography Simulation Code (MUTE)
-
 This repository contains a Python simulation of Muography - a geophysics technique that provides insight into the structures and densities of geological bodies. 
 
 ## Overview
