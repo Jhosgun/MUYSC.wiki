@@ -1,4 +1,3 @@
-# MUYSC wiki
 
 Here you will be an expert in the usage of MUYSC, this awesome framework is developed in a modular form, so, you can learn step by step. So, first thing first.
 
