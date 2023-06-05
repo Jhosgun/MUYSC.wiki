@@ -1,9 +1,7 @@
 
- <summary><h2>Parameter of the telescope</h2></summary>
+  This script, `Telescope.py`, provides a Python class to calculate several telescope parameters given the number of bars, pixel size, panel separation, and the distance from the volcano. 
 
-  
-This script, `telescopeParams.py`, provides a Python class to calculate several telescope parameters given the number of bars, pixel size, panel separation, and the distance from the volcano. 
-
+This module is no necessary to run by itself because it's already integrated in the main class `Muysc.py`
 ## Class: telescopeParams
 
 This class takes in the following parameters: 
