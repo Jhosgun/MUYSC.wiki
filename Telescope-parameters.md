@@ -1,5 +1,5 @@
-<details>
-  <summary><h2>Parameter of the telescope</h2></summary>
+
+ <summary><h2>Parameter of the telescope</h2></summary>
 
   
 This script, `telescopeParams.py`, provides a Python class to calculate several telescope parameters given the number of bars, pixel size, panel separation, and the distance from the volcano. 
@@ -57,6 +57,4 @@ In this example, an instance of `telescopeParams` is created with given paramete
 
 Note: The plotting functions in this script rely on Matplotlib, so ensure you have that library installed before running.
 
-
-</details>
 
