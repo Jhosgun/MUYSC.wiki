@@ -1,4 +1,3 @@
-# TopographyData Class
 
 This Python class is designed to download topography data from the Shuttle Radar Topography Mission (SRTM) Global 1 arc second (SRTMGL1) database.
 
@@ -32,7 +31,7 @@ path = "/path/to/your/directory"
 
 # Download data to specified path
 topo_data.download_to_path(path)
-
+```
 
 This code initializes a TopographyData object for a region near Boulder, Colorado, USA, then downloads the corresponding topographic data files and saves them in the specified path.
 
