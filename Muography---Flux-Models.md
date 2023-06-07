@@ -28,17 +28,17 @@ flux = FluxIntegrated(matrix)
 ## Class Methods
 The `FluxIntegrated` class includes the following methods:
 
-showData(): This method prints the azimuth, cenith, and z values from the input matrix.
+`showData()`: This method prints the azimuth, cenith, and z values from the input matrix.
 
-int_flux(Lm, theta_in): This method calculates and returns the Integrated flux and Open sky flux.
+`int_flux(Lm, theta_in)`: This method calculates and returns the Integrated flux and Open sky flux.
 
-OpenSky(): This method visualizes the cenith matrix as an image plot.
+`OpenSky()`: This method visualizes the cenith matrix as an image plot.
 
-Elevation(Longitude1,Longitude2,Latitude1,Latitude2,Altitude1,Altitude2): This method calculates the elevation between two points.
+`Elevation(Longitude1,Longitude2,Latitude1,Latitude2,Altitude1,Altitude2)`: This method calculates the elevation between two points.
 
-ShowIntegratedFlux(): This method visualizes the integrated flux as an image plot.
+`ShowIntegratedFlux()`: This method visualizes the integrated flux as an image plot.
 
-ShowDensity(): This method visualizes the density as an image plot.
+`ShowDensity()`: This method visualizes the density as an image plot.
 
 ShowOpacity(): This method visualizes the opacity as an image plot.
 
